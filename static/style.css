@@ -1,0 +1,98 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 900px;
+    box-shadow: 0px 0px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type=range] {
+    width: 100%;
+}
+
+select, input[type=range] {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* 3-column grid for categorical dropdowns */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+    gap: 15px; /* spacing between items */
+}
+
+.grid-3 div {
+    display: flex;
+    flex-direction: column;
+}
+
+button {
+    margin-top: 20px;
+    padding: 14px;
+    width: 100%;
+    background: #007BFF;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.result-box {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 18px;
+    min-height: 50px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Risk color-coding */
+.result-box.low {
+    background: #d4edda;
+    color: #155724;
+}
+
+.result-box.medium {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.result-box.high {
+    background: #f8d7da;
+    color: #721c24;
+}

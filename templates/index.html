@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Car Crash Severity Prediction</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Car Crash Severity Prediction 🚗💥</h1>
+        <form id="predictionForm">
+
+            <!-- Numeric sliders -->
+            <div class="section">
+                <h2>Crash Details</h2>
+                <label>Crash Speed (km/h): <span id="speedValue">100</span></label>
+                <input type="range" name="Crash Speed (km/h)" min="20" max="200" value="100" step="1" oninput="speedValue.innerText = this.value">
+                
+                <label>Impact Angle (degrees): <span id="angleValue">90</span></label>
+                <input type="range" name="Impact Angle (degrees)" min="0" max="180" value="90" step="1" oninput="angleValue.innerText = this.value">
+                
+                <label>Vehicle Age (years): <span id="vehicleAgeValue">10</span></label>
+                <input type="range" name="Vehicle Age (years)" min="0" max="20" value="10" step="1" oninput="vehicleAgeValue.innerText = this.value">
+                
+                <label>Driver Age: <span id="driverAgeValue">35</span></label>
+                <input type="range" name="Driver Age" min="18" max="80" value="35" step="1" oninput="driverAgeValue.innerText = this.value">
+                
+                <label>Driver Experience (years): <span id="expValue">10</span></label>
+                <input type="range" name="Driver Experience (years)" min="0" max="50" value="10" step="1" oninput="expValue.innerText = this.value">
+                
+                <label>Alcohol Level (BAC%): <span id="alcoholValue">0.0</span></label>
+                <input type="range" name="Alcohol Level (BAC%)" min="0" max="0.2" value="0" step="0.01" oninput="alcoholValue.innerText = this.value">
+                
+                <label>Visibility Distance (m): <span id="visValue">250</span></label>
+                <input type="range" name="Visibility Distance (m)" min="10" max="500" value="250" step="1" oninput="visValue.innerText = this.value">
+            </div>
+
+            <!-- Categorical dropdowns -->
+            <!-- Categorical dropdowns in 3-column grid -->
+<div class="section">
+    <h2>Safety & Environment</h2>
+    <div class="grid-3">
+        <div>
+            <label>Airbag Deployed:</label>
+            <select name="Airbag Deployed">
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Seatbelt Used:</label>
+            <select name="Seatbelt Used">
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Weather Conditions:</label>
+            <select name="Weather Conditions">
+                <option>Clear</option>
+                <option>Rainy</option>
+                <option>Foggy</option>
+                <option>Snowy</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Road Conditions:</label>
+            <select name="Road Conditions">
+                <option>Dry</option>
+                <option>Wet</option>
+                <option>Icy</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Crash Type:</label>
+            <select name="Crash Type">
+                <option>Rear-end</option>
+                <option>Head-on</option>
+                <option>Side impact</option>
+                <option>Rollover</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Vehicle Type:</label>
+            <select name="Vehicle Type">
+                <option>Sedan</option>
+                <option>SUV</option>
+                <option>Truck</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Brake Condition:</label>
+            <select name="Brake Condition">
+                <option>Good</option>
+                <option>Worn out</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Tire Condition:</label>
+            <select name="Tire Condition">
+                <option>Good</option>
+                <option>Worn out</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Distraction Level:</label>
+            <select name="Distraction Level">
+                <option>None</option>
+                <option>Phone</option>
+                <option>Other</option>
+                <option>Unknown</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Time of Day:</label>
+            <select name="Time of Day">
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+                <option>Night</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Traffic Density:</label>
+            <select name="Traffic Density">
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+        </div>
+    </div>
+</div>
+
+
+            <button type="submit">Predict 🚦</button>
+        </form>
+
+        <div id="result" class="result-box"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
